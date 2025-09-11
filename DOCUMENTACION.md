@@ -1,1 +1,0 @@
-[text](url)https://github.com/Machina-Develops/StockPoint_ProgWebFullStack/blob/6c0bddce105f8ec1672d2c4762b7373cc0040fcc/README.md
