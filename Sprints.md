@@ -10,8 +10,8 @@
 - Frontend inicial (Home, Contacto, Productos).  
 - Backend: creación y gestión de usuarios.  
 - Conexión con base de datos (productos, movimientos).  
+- Juan Opazo y Natalia Martorina dejaron el grupo.
+- Se modifico el DER y modificamos el IEEE830 con las correcciones.
 
-## Sprint 2
-- Implementación de reportes.  
-- Exportación a PDF/Excel.  
-- Pruebas de integración.  
+
+
